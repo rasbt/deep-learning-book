@@ -22,7 +22,7 @@ ax[1].plot([x_min_small, x_max_small], [y_min_small, y_max_small])
 
 ax[0].scatter(X_train[y_train == 0, 0], X_train[y_train == 0, 1],
               label='class 0', marker='o')
-ax[0].scatter(X_train[y_trai == 1, 0], X_train[y_train == 1, 1],
+ax[0].scatter(X_train[y_train == 1, 0], X_train[y_train == 1, 1],
               label='class 1', marker='s')
 
 ax[1].scatter(X_train[y_train == 0, 0], X_train[y_train == 0, 1],
